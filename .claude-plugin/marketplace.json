@@ -1,8 +1,8 @@
 {
-  "name": "my-team-plugin-marketplace",
+  "name": "claude-maketplace",
   "owner": {
-    "name": "Your Organization",
-    "email": "team@your-org.com"
+    "name": "Chris Ondrovic",
+    "email": "ondrovic@gmail.com"
   },
   "metadata": {
     "description": "A curated collection of Claude Code plugins for our team",
